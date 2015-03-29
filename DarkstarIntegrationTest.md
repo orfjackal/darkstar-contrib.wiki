@@ -88,7 +88,7 @@ You must use a relatively new version of maven-surefire-plugin, or the classpath
 You also need to have the BDB native libraries somewhere along the path, or alternative you may set the java.library.path system property with maven-surefire-plugin: http://maven.apache.org/plugins/maven-surefire-plugin/howto.html
 
 
-= Links =
+# Links
 
   * SVN: http://darkstar-contrib.googlecode.com/svn/trunk/darkstar-integration-test/
   * Discussion: http://www.projectdarkstar.com/component/option,com_smf/Itemid,99999999/topic,527.0
